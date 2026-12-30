@@ -1,0 +1,913 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Lovely ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Dancing+Script:wght@500;600;700&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080c1b;
+  color: #fff1f7;
+  font-family: 'Nunito', sans-serif;
+  overflow-x: hidden;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* DREAMY GARDEN */
+
+.garden {
+  position: fixed;
+  inset: 0;
+  z-index: -10;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 25%, #3b4169, transparent 55%),
+    linear-gradient(160deg, #121b31, #21192f 55%, #070b17);
+}
+
+.aurora {
+  position: absolute;
+  inset: -30%;
+  background:
+    radial-gradient(ellipse at 25% 40%, #71d4c328, transparent 40%),
+    radial-gradient(ellipse at 75% 30%, #d17bcf30, transparent 45%),
+    radial-gradient(ellipse at 50% 80%, #f3a5c324, transparent 40%);
+  filter: blur(60px);
+  animation: aurora 20s ease-in-out infinite alternate;
+}
+
+@keyframes aurora {
+  to { transform: translate(5%, -4%) rotate(7deg); }
+}
+
+.moon {
+  position: absolute;
+  top: 9%;
+  right: 12%;
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #fff8e9, #f5d9c5 60%, #d7b5d4);
+  box-shadow: 0 0 35px #ffe8dc55, 0 0 100px #f4c8e833;
+}
+
+.haze {
+  position: absolute;
+  bottom: 10%;
+  inset-inline: -20%;
+  height: 50%;
+  background:
+    radial-gradient(ellipse at 20% 60%, #5d9a8c50, transparent 35%),
+    radial-gradient(ellipse at 80% 70%, #bb6fa35a, transparent 35%);
+  filter: blur(40px);
+}
+
+.tree {
+  position: absolute;
+  bottom: -10%;
+  width: 35%;
+  height: 80%;
+  opacity: .6;
+  background:
+    radial-gradient(ellipse at 20% 15%, #1b413b 0 18%, transparent 19%),
+    radial-gradient(ellipse at 75% 25%, #173a34 0 24%, transparent 25%),
+    radial-gradient(ellipse at 45% 40%, #244b40 0 30%, transparent 31%),
+    linear-gradient(90deg, transparent 45%, #101b26 46% 54%, transparent 55%);
+  filter: blur(5px);
+}
+
+.tree.left { left: -10%; }
+.tree.right { right: -10%; transform: scaleX(-1); }
+
+.ground {
+  position: absolute;
+  bottom: -10%;
+  left: -15%;
+  width: 130%;
+  height: 40%;
+  border-radius: 50% 50% 0 0;
+  background: linear-gradient(#1a3530, #080e13);
+  filter: blur(10px);
+}
+
+.firefly {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: #ffe8ad;
+  border-radius: 50%;
+  box-shadow: 0 0 12px #ffe8ad, 0 0 28px #ffe8ad;
+  animation: firefly 7s ease-in-out infinite alternate;
+}
+
+@keyframes firefly {
+  from { transform: translate(0, 0); opacity: .2; }
+  to { transform: translate(30px, -60px); opacity: 1; }
+}
+
+.petal {
+  position: fixed;
+  top: -30px;
+  width: 13px;
+  height: 19px;
+  background: linear-gradient(135deg, #ffd4e3, #cf5687);
+  border-radius: 80% 15% 80% 20%;
+  opacity: .6;
+  pointer-events: none;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  to { transform: translateY(110vh) rotate(700deg); opacity: 0; }
+}
+
+/* NEW ROMANTIC WELCOME */
+
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 50% 40%, #44305277, transparent 65%),
+    linear-gradient(160deg, #080c1acc, #1a1429bb);
+  backdrop-filter: blur(5px);
+  transition: opacity 1.8s, visibility 1.8s;
+}
+
+.intro.hide {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.welcome-card {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  padding: 38px 25px 35px;
+  border-radius: 35px;
+  border: 1px solid #ffe3ef38;
+  background: linear-gradient(145deg, #fff1f71a, #d5b5e50b, #f9b9d91a);
+  box-shadow: 0 30px 90px #0005, inset 0 1px #ffffff22;
+  backdrop-filter: blur(25px);
+  animation: cardFloat 6s ease-in-out infinite;
+  overflow: hidden;
+}
+
+.welcome-card::before {
+  content: "";
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  top: -120px;
+  left: -70px;
+  background: #ef9cc966;
+  filter: blur(90px);
+}
+
+.welcome-card::after {
+  content: "";
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  bottom: -140px;
+  right: -70px;
+  background: #a49bff66;
+  filter: blur(90px);
+}
+
+@keyframes cardFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.welcome-content {
+  position: relative;
+  z-index: 2;
+}
+
+.tiny-label {
+  font-size: 10px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #e8cce7;
+  margin-bottom: 23px;
+}
+
+.heart-orbit {
+  position: relative;
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  border: 1px solid #f9c9e633;
+  box-shadow: 0 0 45px #e99bc222;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.heart-orbit::before,
+.heart-orbit::after {
+  content: "✧";
+  position: absolute;
+  color: #ffe6ba;
+  font-size: 20px;
+  animation: twinkle 3s ease-in-out infinite alternate;
+}
+
+.heart-orbit::before {
+  top: 8px;
+  right: 5px;
+}
+
+.heart-orbit::after {
+  bottom: 5px;
+  left: 8px;
+  animation-delay: 1s;
+}
+
+.heart {
+  font-size: 48px;
+  color: #ffb4d0;
+  text-shadow: 0 0 20px #ff83bb99;
+  animation: heartBeat 3s ease-in-out infinite;
+}
+
+@keyframes heartBeat {
+  0%, 100% { transform: scale(1); }
+  15% { transform: scale(1.12); }
+  30% { transform: scale(1); }
+  45% { transform: scale(1.08); }
+}
+
+@keyframes twinkle {
+  from { opacity: .3; transform: scale(.8); }
+  to { opacity: 1; transform: scale(1.3); }
+}
+
+.welcome-title {
+  font-family: 'Dancing Script', cursive;
+  font-size: clamp(43px, 12vw, 62px);
+  font-weight: 600;
+  line-height: 1.15;
+  color: #ffe0ee;
+  text-shadow: 0 0 35px #f5a6d655;
+}
+
+.welcome-title span {
+  color: #ffb8d7;
+}
+
+.welcome-text {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 21px;
+  font-style: italic;
+  line-height: 1.6;
+  color: #e9d9ef;
+  margin: 20px 0 25px;
+}
+
+.welcome-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 20px 0;
+  color: #edbfd8;
+  font-size: 13px;
+}
+
+.welcome-divider::before,
+.welcome-divider::after {
+  content: "";
+  height: 1px;
+  width: 45px;
+  background: linear-gradient(90deg, transparent, #e6b9d7);
+}
+
+.welcome-divider::after {
+  transform: rotate(180deg);
+}
+
+.begin {
+  display: inline-block;
+  padding: 15px 30px;
+  border-radius: 50px;
+  border: 1px solid #ffe4f088;
+  background: linear-gradient(135deg, #d58eb8, #a68bce, #e4a6c7);
+  box-shadow: 0 8px 35px #e8a1cb44, inset 0 1px #ffffff88;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: .5px;
+  cursor: pointer;
+  transition: .4s;
+}
+
+.begin:active {
+  transform: scale(.96);
+}
+
+.begin:hover {
+  box-shadow: 0 10px 50px #e8a1cb88;
+  transform: translateY(-2px);
+}
+
+.small-note {
+  font-size: 11px;
+  color: #c9b7d7;
+  margin-top: 20px;
+  letter-spacing: 1px;
+}
+
+/* MAIN GARDEN */
+
+main {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 18px 100px;
+  opacity: 0;
+  transform: translateY(35px);
+  transition: 2s;
+}
+
+main.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #dfc4e9;
+  margin-bottom: 20px;
+}
+
+/* ROSE */
+
+.rose-area {
+  position: relative;
+  width: 220px;
+  height: 270px;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.rose-shadow {
+  position: absolute;
+  bottom: 20px;
+  width: 110px;
+  height: 25px;
+  border-radius: 50%;
+  background: #0008;
+  filter: blur(12px);
+}
+
+.stem {
+  position: absolute;
+  bottom: 20px;
+  width: 7px;
+  height: 150px;
+  border-radius: 100%;
+  background: linear-gradient(90deg, #173a28, #6c9e5b, #1b462b);
+}
+
+.leaf {
+  position: absolute;
+  width: 55px;
+  height: 28px;
+  bottom: 100px;
+  background: linear-gradient(135deg, #75a36a, #19462e 70%);
+  border-radius: 100% 0 100% 0;
+  box-shadow: inset 2px 2px 5px #a8c68a55, 3px 4px 8px #0007;
+}
+
+.leaf.one {
+  left: 65px;
+  transform: rotate(25deg);
+}
+
+.leaf.two {
+  right: 62px;
+  bottom: 75px;
+  transform: rotate(205deg);
+}
+
+.blossom {
+  position: absolute;
+  top: 35px;
+  width: 125px;
+  height: 125px;
+  transform: scale(.05) rotate(-35deg);
+  opacity: 0;
+  transition: transform 4s, opacity 2s;
+  filter: drop-shadow(0 12px 12px #0008);
+}
+
+main.show .blossom {
+  transform: scale(1) rotate(0deg);
+  opacity: 1;
+}
+
+.petalRose {
+  position: absolute;
+  width: 64px;
+  height: 77px;
+  left: 30px;
+  top: 24px;
+  transform-origin: 50% 85%;
+  border-radius: 55% 48% 45% 45%;
+  background: radial-gradient(ellipse at 35% 25%, #ffb0b8, #f25479 20%, #b81745 58%, #680c2c);
+  border: 1px solid #ffb1be44;
+  box-shadow: inset 8px 6px 14px #ffc4c755, inset -8px -12px 16px #570b2a88, 2px 8px 12px #0006;
+}
+
+.petalRose.p1 { transform: rotate(-55deg) translateY(-12px); }
+.petalRose.p2 { transform: rotate(-25deg) translateY(-17px); }
+.petalRose.p3 { transform: rotate(10deg) translateY(-15px); }
+.petalRose.p4 { transform: rotate(45deg) translateY(-10px); }
+.petalRose.p5 { transform: rotate(75deg) translateY(-4px); }
+.petalRose.p6 { transform: rotate(-15deg) scale(.75); }
+.petalRose.p7 { transform: rotate(30deg) scale(.52); }
+.petalRose.p8 { transform: rotate(-40deg) scale(.32); }
+
+.rose-light {
+  position: absolute;
+  top: 15px;
+  left: 35px;
+  width: 35px;
+  height: 25px;
+  border-radius: 50%;
+  background: #fff2df55;
+  filter: blur(12px);
+}
+
+/* PREMIUM LETTER */
+
+.letter {
+  position: relative;
+  width: 100%;
+  max-width: 550px;
+  padding: 35px 25px;
+  border-radius: 28px;
+  overflow: hidden;
+  background: linear-gradient(145deg, #ffe3f51f, #a097da12 45%, #ffc4da18);
+  border: 1px solid #ffdaf144;
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  box-shadow: 0 30px 80px #02061280, inset 0 1px #fff3, 0 0 50px #d77dc51a;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: 2s;
+}
+
+.letter::before {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  top: -140px;
+  right: -100px;
+  border-radius: 50%;
+  background: #ed82c044;
+  filter: blur(80px);
+}
+
+.letter::after {
+  content: "";
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  bottom: -130px;
+  left: -80px;
+  border-radius: 50%;
+  background: #8e9dff33;
+  filter: blur(70px);
+}
+
+main.show .letter {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 1.3s;
+}
+
+.letter-content {
+  position: relative;
+  z-index: 2;
+}
+
+.letter h2 {
+  font-family: 'Dancing Script', cursive;
+  font-size: clamp(34px, 8vw, 48px);
+  text-align: center;
+  line-height: 1.4;
+  margin-bottom: 25px;
+  color: #ffe1ef;
+  text-shadow: 0 0 25px #f18ab555;
+}
+
+.letter p {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 21px;
+  line-height: 1.8;
+  color: #f6eaf8;
+  margin: 18px 0;
+}
+
+.letter .salutation {
+  text-align: center;
+  color: #ffd2e4;
+  font-size: 23px;
+  font-style: italic;
+}
+
+.photo-frame {
+  max-width: 340px;
+  margin: 25px auto;
+  padding: 9px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #f6d6ed, #bca3dd, #eab5c9, #fff0dd);
+  box-shadow: 0 12px 40px #0005, 0 0 30px #f5b9e533;
+}
+
+.photo-frame img {
+  display: block;
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  max-height: 420px;
+}
+
+.photo-caption {
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #edcfe8;
+  margin-top: 12px;
+}
+
+.signature {
+  font-family: 'Dancing Script', cursive;
+  text-align: center;
+  color: #ffd5e8;
+  font-size: 28px;
+  margin-top: 30px;
+  line-height: 1.8;
+}
+
+.end-message {
+  text-align: center;
+  margin-top: 50px;
+  padding: 20px;
+  opacity: 0;
+  transform: translateY(25px);
+  transition: 2s;
+}
+
+.end-message.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.end-message h2 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 40px;
+  color: #ffcadf;
+  text-shadow: 0 0 30px #f58abb66;
+}
+
+.end-message p {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 21px;
+  color: #e6d9ef;
+  margin-top: 15px;
+  line-height: 1.8;
+}
+
+/* MUSIC */
+
+.music-button {
+  position: fixed;
+  bottom: 18px;
+  right: 18px;
+  z-index: 30;
+  border: 1px solid #f8c9e455;
+  border-radius: 30px;
+  padding: 12px 18px;
+  color: #ffe6f2;
+  background: #211b39dd;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 25px #db80b322;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.music-status {
+  position: fixed;
+  bottom: 65px;
+  right: 18px;
+  z-index: 30;
+  max-width: 230px;
+  text-align: right;
+  font-size: 11px;
+  color: #e6cde8;
+  text-shadow: 0 1px 5px #000;
+}
+
+@media (max-width: 480px) {
+  .welcome-card {
+    padding: 32px 21px;
+  }
+
+  .moon {
+    width: 70px;
+    height: 70px;
+    right: 10%;
+  }
+
+  main {
+    padding: 55px 14px 90px;
+  }
+
+  .letter {
+    padding: 28px 20px;
+    border-radius: 23px;
+  }
+
+  .letter p {
+    font-size: 20px;
+    line-height: 1.8;
+  }
+
+  .rose-area {
+    transform: scale(.9);
+    margin-bottom: 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="garden">
+  <div class="aurora"></div>
+  <div class="moon"></div>
+  <div class="haze"></div>
+  <div class="tree left"></div>
+  <div class="tree right"></div>
+  <div class="ground"></div>
+</div>
+
+<!-- WELCOME PAGE -->
+
+<div class="intro" id="intro">
+  <div class="welcome-card">
+    <div class="welcome-content">
+
+      <div class="tiny-label">A little surprise for someone special</div>
+
+      <div class="heart-orbit">
+        <div class="heart">♡</div>
+      </div>
+
+      <h1 class="welcome-title">
+        For My<br>
+        <span>Lovely</span> ❤️
+      </h1>
+
+      <div class="welcome-divider">✧ with love ✧</div>
+
+      <p class="welcome-text">
+        A tiny garden of flowers,<br>
+        a little letter from my heart,<br>
+        and something special<br>
+        just for you, my Guddy. 🌷
+      </p>
+
+      <button class="begin" onclick="beginGarden()">
+        Open My Little Garden ♡
+      </button>
+
+      <div class="small-note">
+        MADE WITH LOVE, JUST FOR YOU
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- MUSIC FILE -->
+
+<audio id="music" loop preload="auto">
+  <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-button" id="musicButton" onclick="toggleMusic()">
+  ♫ Play Music
+</button>
+
+<div class="music-status" id="musicStatus"></div>
+
+<!-- GARDEN LETTER -->
+
+<main id="main">
+
+  <div class="subtitle">A little garden, just for you</div>
+
+  <div class="rose-area">
+    <div class="rose-shadow"></div>
+    <div class="stem"></div>
+    <div class="leaf one"></div>
+    <div class="leaf two"></div>
+
+    <div class="blossom">
+      <div class="petalRose p1"></div>
+      <div class="petalRose p2"></div>
+      <div class="petalRose p3"></div>
+      <div class="petalRose p4"></div>
+      <div class="petalRose p5"></div>
+      <div class="petalRose p6"></div>
+      <div class="petalRose p7"></div>
+      <div class="petalRose p8"></div>
+      <div class="rose-light"></div>
+    </div>
+  </div>
+
+  <section class="letter">
+    <div class="letter-content">
+
+      <h2>🌹 A Little Sorry,<br>My Guddy ❤️</h2>
+
+      <p class="salutation">
+        My sweet little Guddy,<br>
+        my cute angry cat ❤️
+      </p>
+
+      <div class="photo-frame">
+        <img src="couple.png"
+             alt="A dreamy romantic couple under the moon">
+      </div>
+
+      <div class="photo-caption">
+        A LITTLE MEMORY, A LOT OF LOVE 💗
+      </div>
+
+      <p>
+        I'm really sorry for hurting your precious little heart.
+        I never want to be the reason behind your sadness.
+        Will you please forgive your silly boy? 🥹❤️
+      </p>
+
+      <p>
+        And my little cutie, I just want you to know how special
+        you are to me. Your adorable little moods, your beautiful
+        heart, your sweetness, your care, and even your cute angry
+        moments make you so precious. You're a lovely little soul,
+        and I'm genuinely lucky to have you in my life. 🫶🏻💗
+      </p>
+
+      <p class="salutation">
+        Will you forgive me, my pretty girl? 🌷
+      </p>
+
+      <div class="signature">
+        A little love from your man.<br>
+        🖤🕊
+      </div>
+
+    </div>
+  </section>
+
+  <div class="end-message" id="endMessage">
+    <h2>🌹 For My Guddy ❤️</h2>
+    <p>
+      Some feelings are too precious<br>
+      to let anger speak for them.<br><br>
+      A little rose, a little sorry,<br>
+      and a heart wishing you happiness. 🕊️
+    </p>
+    <div style="font-size:35px; margin-top:20px;">
+      ❤️ 🌹 💗
+    </div>
+  </div>
+
+</main>
+
+<script>
+
+/* GARDEN FIRELIES */
+
+for (let i = 0; i < 35; i++) {
+  const f = document.createElement("div");
+  f.className = "firefly";
+  f.style.left = Math.random() * 100 + "%";
+  f.style.top = 20 + Math.random() * 75 + "%";
+  f.style.animationDelay = Math.random() * 8 + "s";
+  f.style.animationDuration = 5 + Math.random() * 8 + "s";
+  document.querySelector(".garden").appendChild(f);
+}
+
+/* FLOATING PETALS */
+
+for (let i = 0; i < 18; i++) {
+  const p = document.createElement("div");
+  p.className = "petal";
+  p.style.left = Math.random() * 100 + "%";
+  p.style.animationDuration = 10 + Math.random() * 15 + "s";
+  p.style.animationDelay = Math.random() * 15 + "s";
+  document.body.appendChild(p);
+}
+
+/* MUSIC */
+
+const music = document.getElementById("music");
+const musicButton = document.getElementById("musicButton");
+const musicStatus = document.getElementById("musicStatus");
+
+async function playMusic() {
+  try {
+    music.volume = 0.65;
+    await music.play();
+    musicButton.textContent = "♫ Pause Music";
+    musicStatus.textContent = "Now playing ♡";
+  } catch (error) {
+    musicButton.textContent = "♫ Play Music";
+    musicStatus.textContent =
+      "Music file not found. Upload song.mp3 beside index.html";
+  }
+}
+
+function toggleMusic() {
+  if (music.paused) {
+    playMusic();
+  } else {
+    music.pause();
+    musicButton.textContent = "♫ Play Music";
+    musicStatus.textContent = "Music paused";
+  }
+}
+
+/* BEGIN THE EXPERIENCE */
+
+function beginGarden() {
+  document.getElementById("intro").classList.add("hide");
+
+  setTimeout(() => {
+    document.getElementById("main").classList.add("show");
+  }, 500);
+
+  /* User tap permits music playback on most mobile browsers */
+  playMusic();
+
+  setTimeout(() => {
+    document.getElementById("endMessage").classList.add("show");
+  }, 9000);
+}
+
+/* MUSIC ERROR HANDLING */
+
+music.addEventListener("error", () => {
+  musicStatus.textContent =
+    "Can't find song.mp3 — check the filename and upload location";
+  musicButton.textContent = "♫ Music Unavailable";
+});
+
+music.addEventListener("playing", () => {
+  musicStatus.textContent = "Now playing ♡";
+  musicButton.textContent = "♫ Pause Music";
+});
+
+music.addEventListener("pause", () => {
+  musicButton.textContent = "♫ Play Music";
+});
+
+</script>
+
+</body>
+</html>
